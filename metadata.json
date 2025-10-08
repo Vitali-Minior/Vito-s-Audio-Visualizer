@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Audio Visualizer",
+  "description": "A complex, real-time music visualizer that renders beautiful animations from your computer's system audio using the Web Audio API and Canvas.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
